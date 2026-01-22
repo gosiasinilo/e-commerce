@@ -1,0 +1,73 @@
+@use "../../sass/variables" as *;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card {
+  min-width: 250px;
+  min-height: 350px;
+  background-position: center;
+  background-size: cover;
+  transition: transform 0.3s ease-in-out;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.info {
+  text-align: center;
+  margin-top: 0.5em;
+  color: $secondary-color;
+}
+
+.h3 {
+  font-family: $text;
+  font-size: medium;
+  font-weight: 300;
+  margin-bottom: 0.25em;
+}
+
+.p {
+  font-family: $text;
+  font-size: 0.85em;
+  &:hover {
+    color: $accent-color;
+  }
+
+  i {
+    margin-left: 0.3em;
+    &:hover {
+      color: $accent-color;
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1em;
+  margin-top: 1.5em;
+}
+
+.button {
+  background-color: $accent-color;
+  border: none;
+  padding: 0.6em 1em;
+  border-radius: 4px;
+  cursor: pointer;
+  color: white;
+  font-size: 0.8em;
+  &:hover {
+    background-color: darken($accent-color, 10%);
+  }
+
+  a {
+    color: white;
+    text-decoration: none;
+  }
+}

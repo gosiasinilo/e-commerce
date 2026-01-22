@@ -1,0 +1,112 @@
+@use "../../sass/variables" as *;
+
+.container {
+  max-width: 1200px;
+  margin: 2em auto;
+  text-align: center;
+}
+
+.cardGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+  justify-content: center;
+}
+
+.card {
+  min-width: 150px;
+  min-height: 250px;
+  background-position: center;
+  background-size: cover;
+  transition: transform 0.3s ease-in-out;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
+
+.cardImage {
+  width: 150px;
+  height: 200px;
+  background-position: center;
+  background-size: cover;
+}
+
+.info {
+  text-align: center;
+  padding: 0.5em;
+}
+
+.h1 {
+  font-family: $heading;
+  text-overflow: inherit;
+  font-size: 1.5em;
+  line-height: 2em;
+  color: $accent-color;
+  text-align: center;
+  padding: 2em;
+}
+
+.h2 {
+  font-family: $text;
+  font-size: 1em;
+  color: $secondary-color;
+}
+
+.p {
+  font-family: $text;
+  font-size: 0.9em;
+  color: $text-color;
+  margin: 0em;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5em;
+  margin-bottom: 0.5em;
+
+  button {
+    padding: 0.3em 0.6em;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background: #f9f9f9;
+    &:hover {
+      background: #eee;
+    }
+  }
+
+  span {
+    font-weight: bold;
+  }
+}
+
+.button {
+  padding: 0.5em 1em;
+  background-color: $accent-color;
+  color: white;
+  border: none;
+  cursor: pointer;
+  &:hover {
+    background-color: darken($accent-color, 10%);
+  }
+}
+
+.summary {
+  margin-top: 2em;
+  h2 {
+    margin-bottom: 1em;
+  }
+}
+
+.checkout {
+  padding: 0.7em 1.5em;
+  background-color: $accent-color;
+  color: white;
+  border: none;
+  cursor: pointer;
+  &:hover {
+    background-color: darken($accent-color, 10%);
+  }
+}

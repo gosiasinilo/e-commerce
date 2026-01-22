@@ -1,0 +1,66 @@
+@use "../../sass/variables" as *;
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em 2em;
+  background: white;
+  position: relative;
+  z-index: 2000;
+}
+
+.hamburger {
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: $secondary-color;
+}
+
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: $heading;
+  font-size: 1.5em;
+  color: $logo-color;
+  margin: 0;
+}
+
+.cart {
+  font-size: 1.2rem;
+  color: $secondary-color;
+  &:hover {
+    color: $accent-color;
+  }
+}
+
+.drawer {
+  position: fixed;
+  top: 5em;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background: $primary-color;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem 1.5rem;
+  z-index: 1000;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+}
+
+.open {
+  transform: translateX(0);
+}
+
+.drawer a {
+  text-decoration: none;
+  font-size: 1.2em;
+  color: $secondary-color;
+
+  &:hover {
+    color: #fb962a;
+  }
+}

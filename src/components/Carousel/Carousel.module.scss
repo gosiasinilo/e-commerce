@@ -1,0 +1,66 @@
+@use "../../sass/variables" as *;
+
+.h1 {
+  font-family: $heading;
+  text-overflow: inherit;
+  font-size: 1.5em;
+  line-height: 2em;
+  color: $accent-color;
+  text-align: center;
+  padding: 2em;
+}
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 2rem auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: $primary-color;
+}
+
+.slide {
+  flex: 0 0 100%;
+  text-align: center;
+  transition: transform 0.5s ease-in-out;
+  padding: 1rem;
+
+  &__img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+  }
+
+  &__h3 {
+    font-family: $text;
+    font-size: small;
+    font-weight: 300;
+  }
+}
+
+.arrowLeft,
+.arrowRight {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: $primary-color;
+  border: none;
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.arrowLeft {
+  left: 1rem;
+}
+
+.arrowRight {
+  right: 1rem;
+}
