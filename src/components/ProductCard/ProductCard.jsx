@@ -1,4 +1,4 @@
-import classes from './productCard.module.scss';
+import classes from './ProductCard.module.scss';
 import { Link } from 'react-router';
 import { useFavourites } from '../../context/FauvoriteContext';
 import { useCart } from '../../context/CartContext';
