@@ -1,10 +1,11 @@
 import classes from './HeroSection.module.scss';
+import diaryImg from '../../assets/diary.jpg';
 
 export default function HeroSection() {
   return (
     <section className={classes.hero}>
       <img
-        src="/../../src/assets/diary.jpg"
+        src={diaryImg}
         alt="new collection"
         className={classes.image}
       />
